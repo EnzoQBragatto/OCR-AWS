@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Exemplo ilustrativo de relatório OCR gerado">
+  <rect width="920" height="300" fill="#0f172a" rx="16"/>
+  <text x="42" y="58" fill="#67e8f9" font-family="Arial, sans-serif" font-size="25" font-weight="700">output/documento.md</text>
+  <text x="42" y="110" fill="#e2e8f0" font-family="Consolas, monospace" font-size="19"># Texto extraído</text>
+  <text x="42" y="150" fill="#cbd5e1" font-family="Consolas, monospace" font-size="17">Nome: Maria da Silva</text>
+  <text x="42" y="184" fill="#cbd5e1" font-family="Consolas, monospace" font-size="17">Documento processado com Amazon Textract</text>
+  <text x="42" y="242" fill="#86efac" font-family="Consolas, monospace" font-size="16">Confiança média: 98.4%</text>
+</svg>
