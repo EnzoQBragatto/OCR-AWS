@@ -1,6 +1,6 @@
 # OCR de Imagens com Amazon Textract
 
-Projeto prático do Bootcamp DIO — **Análise Avançada de Imagens e Texto com IA na AWS**.
+Projeto prático do Bootcamp da Nublify no DIO — **Análise Avançada de Imagens e Texto com IA na AWS**.
 
 O projeto envia uma imagem local ao Amazon Textract e transforma o resultado em arquivos reutilizáveis: texto puro, JSON completo e um relatório em Markdown. Ele demonstra o uso de OCR gerenciado para digitalizar documentos, notas fiscais, contratos e outros conteúdos escaneados.
 
